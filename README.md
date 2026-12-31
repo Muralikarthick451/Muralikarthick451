@@ -49,6 +49,6 @@ I am an **iOS Developer** passionate about crafting responsive, elegant, and nat
 ### 📬 Connect With Me
 
 - **GitHub:** [@Muralikarthick451](https://github.com/Muralikarthick451)
-- **LinkedIn:** [Murali Karthick](https://www.linkedin.com) *(Update with your direct URL)*
+- **LinkedIn:** [Murali Karthick](https://www.linkedin.com/in/murali-karthick-492a8b18b/) 
 
 ⭐️ *Feel free to explore my repositories and star them if you find them helpful!*
