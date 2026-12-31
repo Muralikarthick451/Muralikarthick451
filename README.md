@@ -1,0 +1,54 @@
+# Hi there, I'm Murali Karthick 👋 🚀
+
+[![iOS Developer](https://img.shields.io/badge/Role-iOS%20Developer-007AFF?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Muralikarthick451)
+[![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)](https://developer.apple.com/swift/)
+[![SwiftUI](https://img.shields.io/badge/SwiftUI-0056D2?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/xcode/swiftui/)
+
+I am an **iOS Developer** passionate about crafting responsive, elegant, and native Apple ecosystem experiences. I focus on modern architecture, clean code principles, and intuitive user interfaces.
+
+---
+
+### 🛠️ Tech Stack & Skills
+
+**Languages & Frameworks:**
+- **Languages:** Swift 6, Objective-C, Dart
+- **UI & Layout:** SwiftUI, UIKit, AutoLayout
+- **Data Persistence:** SwiftData, CoreData
+- **Architecture & Patterns:** MVVM, Clean Architecture, Protocol-Oriented Programming (POP), `@Observable`
+- **Asynchronous Programming:** Swift Concurrency (`async/await`, Actors, `@MainActor`), Combine
+- **Native Apple Frameworks:** Swift Charts, LocalAuthentication (FaceID/TouchID), MapKit, App Intents
+- **Cross-Platform:** Flutter
+
+**Tools & Practices:**
+- **IDE:** Xcode, VS Code
+- **Version Control:** Git, GitHub
+- **Package Management:** Swift Package Manager (SPM), CocoaPods
+- **Testing:** XCTest, Unit Testing, UI Testing
+
+---
+
+### 🌟 Featured Repositories
+
+| Project | Highlights | Tech Stack |
+| :--- | :--- | :--- |
+| 🌍 **[Voyage](https://github.com/Muralikarthick451/Voyage)** | Offline-first intelligent trip planner with native persistence. | SwiftUI, SwiftData, Swift Concurrency |
+| 📰 **[TechPulse](https://github.com/Muralikarthick451/TechPulse)** | Scalable news reader built with clean architecture and robust networking. | SwiftUI, MVVM, `@Observable`, URLSession |
+| 💰 **[FinanceFocus](https://github.com/Muralikarthick451/FinanceFocus)** | Financial dashboard with interactive visualizations & biometric security. | SwiftUI, Swift Charts, LocalAuthentication |
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Muralikarthick451&show_icons=true&theme=radical&count_private=true" alt="Murali's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muralikarthick451&layout=compact&theme=radical" alt="Top Languages" />
+</div>
+
+---
+
+### 📬 Connect With Me
+
+- **GitHub:** [@Muralikarthick451](https://github.com/Muralikarthick451)
+- **LinkedIn:** [Murali Karthick](https://www.linkedin.com) *(Update with your direct URL)*
+
+⭐️ *Feel free to explore my repositories and star them if you find them helpful!*
