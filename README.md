@@ -34,6 +34,9 @@ I am an **iOS Developer** passionate about crafting responsive, elegant, and nat
 | 🌍 **[Voyage](https://github.com/Muralikarthick451/Voyage)** | Offline-first intelligent trip planner with native persistence. | SwiftUI, SwiftData, Swift Concurrency |
 | 📰 **[TechPulse](https://github.com/Muralikarthick451/TechPulse)** | Scalable news reader built with clean architecture and robust networking. | SwiftUI, MVVM, `@Observable`, URLSession |
 | 💰 **[FinanceFocus](https://github.com/Muralikarthick451/FinanceFocus)** | Financial dashboard with interactive visualizations & biometric security. | SwiftUI, Swift Charts, LocalAuthentication |
+| 🏥 **[MediCare](https://github.com/Muralikarthick451/MediCare)** | Flutter healthcare prototype — splash-to-home flow with service cards. | Flutter, Dart, Material Design |
+| 🧰 **[SwiftUtilityKit](https://github.com/Muralikarthick451/SwiftUtilityKit)** | Dependency-free Swift extensions (Date/String/Array/JSON) with tests. | Swift Package Manager, XCTest |
+| 🧠 **[DSA-in-Swift](https://github.com/Muralikarthick451/DSA-in-Swift)** | Classic algorithms by pattern — arrays, strings, search/DP, graphs. | Swift, XCTest |
 
 ---
 
@@ -49,6 +52,6 @@ I am an **iOS Developer** passionate about crafting responsive, elegant, and nat
 ### 📬 Connect With Me
 
 - **GitHub:** [@Muralikarthick451](https://github.com/Muralikarthick451)
-- **LinkedIn:** [Murali Karthick](https://www.linkedin.com/in/murali-karthick-492a8b18b/) 
+<- **LinkedIn:** [Murali Karthick](https://www.linkedin.com/in/murali-karthick-492a8b18b/)
 
 ⭐️ *Feel free to explore my repositories and star them if you find them helpful!*
