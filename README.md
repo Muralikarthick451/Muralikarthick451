@@ -4,7 +4,7 @@
 [![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)](https://developer.apple.com/swift/)
 [![SwiftUI](https://img.shields.io/badge/SwiftUI-0056D2?style=for-the-badge&logo=apple&logoColor=white)](https://developer.apple.com/xcode/swiftui/)
 
-I am an **iOS Developer** passionate about crafting responsive, elegant, and native Apple ecosystem experiences. I focus on modern architecture, clean code principles, and intuitive user interfaces.
+I am an **iOS Developer with 5+ years of experience** crafting responsive, elegant, and native Apple ecosystem experiences. I focus on modern architecture, clean code principles, and intuitive user interfaces.
 
 ---
 
@@ -37,6 +37,12 @@ I am an **iOS Developer** passionate about crafting responsive, elegant, and nat
 | 🏥 **[MediCare](https://github.com/Muralikarthick451/MediCare)** | Flutter healthcare prototype — splash-to-home flow with service cards. | Flutter, Dart, Material Design |
 | 🧰 **[SwiftUtilityKit](https://github.com/Muralikarthick451/SwiftUtilityKit)** | Dependency-free Swift extensions (Date/String/Array/JSON) with tests. | Swift Package Manager, XCTest |
 | 🧠 **[DSA-in-Swift](https://github.com/Muralikarthick451/DSA-in-Swift)** | Classic algorithms by pattern — arrays, strings, search/DP, graphs. | Swift, XCTest |
+| 🛍️ **[ShopSphere](https://github.com/Muralikarthick451/ShopSphere)** | Full shopping app — catalog, search/filter, persistent cart, promo codes, demo checkout. | SwiftUI, SwiftData, MVVM |
+| 📖 **[RecipeBook](https://github.com/Muralikarthick451/RecipeBook)** | Cookbook with ingredient search, serving scaler, favorites & step-by-step Cooking Mode. | SwiftUI, SwiftData |
+| 🔥 **[HabitFlow](https://github.com/Muralikarthick451/HabitFlow)** | Habit tracker with day streaks and a weekly Swift Charts view. | SwiftUI, SwiftData, Swift Charts |
+| 📝 **[ChecklistNotes](https://github.com/Muralikarthick451/ChecklistNotes)** | UIKit notes app — Core Data persistence, rich-text editing, checklist items. | UIKit, CoreData, MVVM |
+| 🍅 **[FocusTimer](https://github.com/Muralikarthick451/FocusTimer)** | macOS menu-bar Pomodoro timer with a unit-tested pure-Swift core. | SwiftUI, macOS, SPM |
+| 🌐 **[SwiftAPIClient](https://github.com/Muralikarthick451/SwiftAPIClient)** | Async HTTP client — protocol transport, typed decoding, retries, mock tests. | Swift, async/await, SPM |
 
 ---
 
